@@ -1,0 +1,65 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    display: flex;
+    background: #1a0b2e;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+}
+.gocard{
+    width: 90%;
+    max-width: 1200px;
+    border-radius: 20px;
+    color: white;
+    
+    background: linear-gradient(135 deg, #2b0a3d, #7b2ff7);
+    padding: 30px;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar ul{
+    display: flex;
+    list-style: none;
+    gap: calc(20px);
+    
+}
+.context{
+    display: flex;
+    margin-top: 50px;
+    align-items: center;
+    justify-content: center;
+}
+.left{
+    flex: 1;
+
+}
+.left h1{
+    font-weight: bold;
+    font-size: 60px;
+}
+.right{
+    flex: 1;
+    text-align: right;
+}
+.right img{
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 30px rgba(255, 255, 255, 0.2);
+}
+.clips{
+    display: flex;
+    gap: calc(15px);
+    margin-top: 30px;
+
+}
+.clip{
+    height: 90px;
+    width: 150px;
+    border-radius: 10px;
+    background: rgba(255, 255 , 255 , 0.1)
+    
+}
